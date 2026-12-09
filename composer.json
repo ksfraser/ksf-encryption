@@ -1,0 +1,26 @@
+{
+    "name": "ksfraser/ksf-encryption",
+    "description": "KSF two-layer encryption: AES-256-CBC data key per record + RSA-OAEP per-recipient key wrap, with an app-owner master (master-master) key for emergency decryption. Pure OpenSSL, platform-agnostic (no DB, no framework).",
+    "type": "library",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Kevin Fraser",
+            "email": "kevin@ksfraser.ca"
+        }
+    ],
+    "require": {
+        "php": ">=7.3",
+        "ext-openssl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ksfraser\\Encryption\\": "src/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "7.3"
+        }
+    }
+}
